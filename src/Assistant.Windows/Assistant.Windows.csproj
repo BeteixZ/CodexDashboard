@@ -21,7 +21,7 @@
     <ProjectReference Include="../Codex.Control/Codex.Control.csproj" />
     <PackageReference Include="QRCoder" Version="1.8.1" />
     <PackageReference Include="PdfPig" Version="0.1.16" />
-    <PackageReference Include="Microsoft.IdentityModel.JsonWebTokens" Version="8.23.0" />
+    <PackageReference Include="Microsoft.IdentityModel.JsonWebTokens" Version="8.25.0" />
     <FrameworkReference Include="Microsoft.AspNetCore.App" />
     <Compile Include="../../ProductStatusBridge.cs" Link="ProductStatusBridge.cs" />
     <Compile Include="../../ProductLifecycleTest.cs" Link="ProductLifecycleTest.cs" />
